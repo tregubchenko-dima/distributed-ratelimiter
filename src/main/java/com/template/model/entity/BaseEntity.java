@@ -16,10 +16,16 @@ public class BaseEntity {
 
     @Id
     @Column(name = "id")
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @GeneratedValue(strategy = GenerationType.AUTO)
     private UUID id;
 
     @Version
     @Column(name = "version")
     private Long version;
+
+//    @PrePersist
+//    @PreUpdate
+//    public void preInsert() {
+//        this.id = UUID.randomUUID();
+//    }
 }

@@ -1,7 +1,4 @@
 databaseChangeLog:
   - include:
-      file: table-template.sql
-      relativeToChangelogFile: true
-  - include:
-      file: table-template_02.sql
+      file: table-users.sql
       relativeToChangelogFile: true
